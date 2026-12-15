@@ -30,3 +30,6 @@ __pycache__/
 
 # scratch api dumps
 response.json
+
+# Local editorial drafts and rehearsal builds
+.wrapped/

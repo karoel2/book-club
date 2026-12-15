@@ -1,0 +1,26 @@
+---
+import { edition } from '../../../scripts/wrapped/edition.mjs'
+import { url } from '../../lib/url'
+import '../../components/wrapped/style.css'
+export function getStaticPaths(){
+ const data=edition(process.env.WRAPPED_DRAFT==='1')
+ return data?Object.keys(data.decks).map(key=>({params:{slug:key==='club'?undefined:key},props:{key,data}})):[]
+}
+const {key,data}=Astro.props
+const payload={...data,decks:{[key]:data.decks[key]},key,base:url('/wrapped/'),home:url('/')}
+---
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Book Club Wrapped</title>
+</head>
+<body>
+<main id="wrapped"></main>
+<script type="application/json" id="edition" set:html={JSON.stringify(payload).replaceAll('<','\\u003c')}></script>
+<script>
+ import '../../components/wrapped/player.js'
+</script>
+</body></html>
