@@ -1,17 +1,17 @@
 {
-  "title": "Zmora",
-  "author": "R. Małecki",
-  "cover": "zmora",
+  "title": "Ślepowidzenie",
+  "author": "Peter Watts",
+  "cover": "slepowidzenie",
   "categories": ["Artificial intelligence"],
   "description": null,
-  "date": "17/11/26",
+  "date": "12/01/27",
   "time": "18:00",
-  "checkedAt": "2026-11-04",
+  "checkedAt": "2026-12-17",
   "availability": {
-    "storytel": { "available": true, "url": "https://www.storytel.com/pl/books/11496601" },
-    "bookbeat": { "available": false, "url": "https://www.bookbeat.com/pl/book/1167741" },
-    "audioteka": { "available": true, "url": "https://audioteka.com/pl/audiobook/zmora-wydawnictwo-literackie/" },
-    "legimi": { "available": true, "url": "https://www.legimi.pl/ebook-zmora-robert-malecki,b1402412.html" },
-    "biblioteka_raczynskich": { "available": false, "url": "https://omnis-br.primo.exlibrisgroup.com/discovery/search?query=any,contains,Zmora&tab=LibraryCatalog&search_scope=MyInstitution2&vid=48OMNIS_BRP:BRACZ&offset=0" }
+    "storytel": { "available": false, "url": "https://www.storytel.com/pl/search-%C5%9Alepowidzenie" },
+    "bookbeat": { "available": false, "url": "https://www.bookbeat.com/pl/search?query=%C5%9Alepowidzenie" },
+    "audioteka": { "available": true, "url": "https://audioteka.com/pl/audiobook/slepowidzenie/" },
+    "legimi": { "available": false, "url": "https://www.legimi.pl/ebooki/?searchPhrase=%C5%9Alepowidzenie&format=unlimited_audio" },
+    "biblioteka_raczynskich": { "available": true, "url": "https://omnis-br.primo.exlibrisgroup.com/discovery/search?query=any,contains,%C5%9Alepowidzenie&tab=LibraryCatalog&search_scope=MyInstitution2&vid=48OMNIS_BRP:BRACZ&offset=0" }
   }
 }
